@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Sohil Chaudhari 👋
 
-<!--
-**sohilchaudhari/sohilchaudhari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## MS Health Data Science Student
+Saint Louis University | licensed Registered Nurse (TEXAS) | Healthcare Analytics
 
-Here are some ideas to get you started:
+### About Me
+- Registered Nurse with nearly 3 years of clinical experience
+- MS in Health Data Science at Saint Louis University
+- Interested in Healthcare Analytics, Machine Learning, and Predictive Modeling
+- Skilled in Python, SQL, R, BigQuery, Snowflake, and Looker Studio
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Current Capstone Project
+Building a Reproducible Healthcare Cost and Utilization Analytics Pipeline: An End-to-End Cloud-Based Solution Using Synthetic Claims Data
+
+### Technical Skills
+- Python
+- SQL
+- R
+- BigQuery
+- Snowflake
+- Looker Studio
+- Machine Learning
+- Data Visualization
+
+### Career Interests
+- Healthcare Data Analyst
+- Clinical Data Analyst
+- Health Informatics
+- Nursing Analytics
+
+### Contact
+📧 csohils786@gmail.com
+💼 LinkedIn: www.linkedin.com/in/sohil-chaudhari-11bb1b27a
